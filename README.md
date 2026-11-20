@@ -8,15 +8,15 @@ A secure Banking Management System developed using Java, Spring Boot, Spring Sec
 
 ## Features
 
-- User Registration & Login
-- JWT Authentication & Authorization
-- Multi-Currency Bank Accounts
-- Fund Transfer Between Accounts
-- Currency Conversion
-- Debit/Credit Card Management
-- Transaction History
-- Exchange Rate API Integration
-- Secure REST APIs
+- User Registration & Login.
+- JWT Authentication & Authorization.
+- Multi-Currency Bank Accounts.
+- Fund Transfer Between Accounts.
+- Currency Conversion.
+- Debit/Credit Card Management.
+- Transaction History.
+- Exchange Rate API Integration.
+- Secure REST APIs.
 
 ---
 
