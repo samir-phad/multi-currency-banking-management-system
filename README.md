@@ -24,10 +24,10 @@ A secure Banking Management System developed using Java, Spring Boot, Spring Sec
 
 ### Backend
 - Java 21
-- Spring Boot
-- Spring Security
-- JWT
-- Hibernate / JPA
+- Spring Boot.
+- Spring Security.
+- JWT.
+- Hibernate / JPA.
 
 ### Database
 - PostgreSQL
