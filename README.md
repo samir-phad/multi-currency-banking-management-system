@@ -69,9 +69,9 @@ src
 
 ### Accounts
 
-- Create Account
-- Get Accounts
-- Find Account
+- Create Account.
+- Get Accounts.
+- Find Account.
 
 ### Banking
 
