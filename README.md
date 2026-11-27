@@ -64,8 +64,8 @@ src
 
 ### Authentication
 
-- Register User
-- Login
+- Register User.
+- Login.
 
 ### Accounts
 
@@ -75,9 +75,9 @@ src
 
 ### Banking
 
-- Transfer Money
-- Currency Conversion
-- Exchange Rates
+- Transfer Money.
+- Currency Conversion.
+- Exchange Rates.
 
 ### Card
 
